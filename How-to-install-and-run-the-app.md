@@ -1,11 +1,11 @@
 Steps to install the app:
 
+***
+
 1. Clone the repo locally:
 `git clone https://github.com/mparhiz/eComm.git`
 
 2. Run npm and bower:
-***
-
 `npm install`
 `bower install`
 
